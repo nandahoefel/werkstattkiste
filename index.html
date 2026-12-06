@@ -6,6 +6,7 @@ const pools={
   "was": [
     "Eine Person",
     "Mehrere Personen",
+    "Ein Porträt",
     "Ein Tier",
     "Ein Gebäude",
     "Eine Stadtszene",
@@ -58,7 +59,8 @@ const pools={
     "Das Motiv nicht in der Mitte platzieren",
     "Das Motiv wiederholen",
     "Nicht aufs Papier schauen",
-    "Etwas aufkleben"
+    "Etwas aufkleben",
+    "Mit einem ungewöhnlichen Werkzeug arbeiten"
   ]
 };
 const sizes=Object.values(pools).map(p=>p.length);document.getElementById('count').textContent=`${sizes.reduce((a,b)=>a+b,0)} Impulse · ${sizes.reduce((a,b)=>a*b,1).toLocaleString('de-DE')} mögliche Kombinationen`;
