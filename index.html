@@ -7,9 +7,11 @@ const pools={
     "Eine Person",
     "Mehrere Personen",
     "Ein Porträt",
+    "Ein Körperteil",
     "Ein Tier",
     "Ein Gebäude",
     "Eine Stadtszene",
+    "Ein Innenraum",
     "Eine Landschaft",
     "Eine Pflanze",
     "Ein Stillleben",
@@ -58,9 +60,10 @@ const pools={
     "Das Motiv am Bildrand anschneiden",
     "Das Motiv nicht in der Mitte platzieren",
     "Das Motiv wiederholen",
-    "Nicht aufs Papier schauen",
+    "Stift oder Pinsel ganz hinten halten",
     "Etwas aufkleben",
-    "Mit einem ungewöhnlichen Werkzeug arbeiten"
+    "Mit einem ungewöhnlichen Werkzeug arbeiten",
+    "Schrift integrieren"
   ]
 };
 const sizes=Object.values(pools).map(p=>p.length);document.getElementById('count').textContent=`${sizes.reduce((a,b)=>a+b,0)} Impulse · ${sizes.reduce((a,b)=>a*b,1).toLocaleString('de-DE')} mögliche Kombinationen`;
