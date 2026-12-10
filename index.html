@@ -64,7 +64,9 @@ const pools={
     "Etwas aufkleben",
     "Mit etwas arbeiten, das nicht dafür gedacht ist",
     "Selten benutzte Zeichen- oder Malmittel verwenden",
-    "Schrift integrieren"
+    "Schrift integrieren",
+    "Über das Motiv hinaus zeichnen oder malen",
+    "Das Motiv überlagern"
   ]
 };
 document.getElementById('draw').addEventListener('click',()=>{for(const [key,pool] of Object.entries(pools)){document.getElementById(key).textContent=pool[Math.floor(Math.random()*pool.length)];}document.getElementById('draw').textContent='Neue Kombination ziehen';});
