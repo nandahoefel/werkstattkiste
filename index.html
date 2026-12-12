@@ -13,11 +13,20 @@ const pools={
     "Eine Stadtszene",
     "Ein Innenraum",
     "Eine Landschaft",
-    "Eine Pflanze",
+    "Eine beliebige Pflanze",
     "Ein Stillleben",
-    "Ein Gegenstand",
+    "Ein beliebiger Gegenstand",
     "Was du gerade siehst",
-    "Etwas Ungegenständliches"
+    "Etwas Ungegenständliches",
+    "Ein Möbelstück",
+    "Ein Kleidungsstück",
+    "Ein beliebiges Fahrzeug",
+    "Ein Auto",
+    "Ein Fahrrad",
+    "Eine Blume",
+    "Ein Baum",
+    "Eine Fantasiefigur",
+    "Eine Alltagsszene"
   ],
   "wie": [
     "Eine einzige durchgängige Linie",
@@ -68,7 +77,10 @@ const pools={
     "Selten benutzte Zeichen- oder Malmittel verwenden",
     "Schrift integrieren",
     "Über das Motiv hinaus zeichnen oder malen",
-    "Das Motiv überlagern"
+    "Das Motiv überlagern",
+    "Auf einer ungewöhnlichen Unterlage arbeiten",
+    "Auf getöntem Papier arbeiten",
+    "Nur einen Teil des Motivs detailliert ausarbeiten"
   ]
 };
 document.getElementById('draw').addEventListener('click',()=>{for(const [key,pool] of Object.entries(pools)){document.getElementById(key).textContent=pool[Math.floor(Math.random()*pool.length)];}document.getElementById('draw').textContent='Neue Kombination ziehen';});
