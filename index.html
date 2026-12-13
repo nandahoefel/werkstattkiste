@@ -26,7 +26,11 @@ const pools={
     "Eine Blume",
     "Ein Baum",
     "Eine Fantasiefigur",
-    "Eine Alltagsszene"
+    "Eine Alltagsszene",
+    "Essen und Trinken",
+    "Deine Zeichen- und Malmaterialien",
+    "Viele unterschiedliche Dinge",
+    "Ein Buch oder mehrere Bücher"
   ],
   "wie": [
     "Eine einzige durchgängige Linie",
@@ -44,7 +48,11 @@ const pools={
     "Geometrische Formen",
     "Organische Formen",
     "Das Motiv in einzelne Formen zerlegen",
-    "Zeichnen oder malen nach Belieben"
+    "Zeichnen oder malen nach Belieben",
+    "Nur gerade Linien",
+    "Zitternde Linien",
+    "Kleine, sich wiederholende Zeichen",
+    "Das Motiv aus Flecken entwickeln"
   ],
   "und": [
     "Farbe bewusst über die Linien malen",
@@ -80,7 +88,14 @@ const pools={
     "Das Motiv überlagern",
     "Auf einer ungewöhnlichen Unterlage arbeiten",
     "Auf getöntem Papier arbeiten",
-    "Nur einen Teil des Motivs detailliert ausarbeiten"
+    "Nur einen Teil des Motivs detailliert ausarbeiten",
+    "Farbe oder Tinte aufs Bild spritzen",
+    "In mehreren Schichten arbeiten",
+    "Weiche Übergänge schaffen",
+    "Harte Kanten betonen",
+    "Das Motiv auf das Wesentliche reduzieren",
+    "Vorder- und Hintergrund unterschiedlich gestalten",
+    "Das Motiv in Teile zerlegen und neu zusammensetzen"
   ]
 };
 document.getElementById('draw').addEventListener('click',()=>{for(const [key,pool] of Object.entries(pools)){document.getElementById(key).textContent=pool[Math.floor(Math.random()*pool.length)];}document.getElementById('draw').textContent='Neue Kombination ziehen';});
