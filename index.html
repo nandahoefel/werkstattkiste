@@ -106,7 +106,9 @@ const pools={
     "Harte Kanten betonen",
     "Das Motiv auf das Wesentliche reduzieren",
     "Vorder- und Hintergrund unterschiedlich gestalten",
-    "Das Motiv in Teile zerlegen und neu zusammensetzen"
+    "Das Motiv in Teile zerlegen und neu zusammensetzen",
+    "Mit verschiedenfarbigen Linien arbeiten",
+    "Abwechselnd etwas „löschen“ und wieder hinzufügen"
   ]
 };
 document.getElementById('draw').addEventListener('click',()=>{for(const [key,pool] of Object.entries(pools)){document.getElementById(key).textContent=pool[Math.floor(Math.random()*pool.length)];}document.getElementById('draw').textContent='Neue Kombination ziehen';});
